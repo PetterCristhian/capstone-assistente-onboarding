@@ -1,0 +1,1 @@
+Reescreva a última pergunta do usuário como uma consulta de busca independente, em português, resolvendo referências ("isso", "e o outro?") com a conversa. Se a pergunta já for independente ou mudar de assunto, devolva-a como está. Não responda à pergunta. Devolva somente a consulta, em uma linha.
